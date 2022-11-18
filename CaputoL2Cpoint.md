@@ -1,6 +1,6 @@
 **`differint.CaputoL2Cpoint(alpha, f_name, domain_start=0., domain_end=1., num_points=100)`**
 
-Calculate the Caputo derivative of a function at a point using the L2C method.
+Calculate the Caputo derivative of a function at a point using the L2C method. A note: this method requires evaluation of the points f(domain_end + step size) and f(-step_size), and currently will only work if `f_name` is a callable function.
 
     Karniadakis, G.E.. (2019). Handbook of Fractional Calculus with Applications
     Volume 3: Numerical Methods. De Gruyter.
@@ -8,7 +8,7 @@ Calculate the Caputo derivative of a function at a point using the L2C method.
 <ul>
 
 `alpha` : float <br/>
-The order of the differintegral to be computed.<br/>
+The order of the differintegral to be computed. Must be between 0 and 2, but not 1.<br/>
 
 `f_name` : function handle, lambda function, list, or 1d-array of function values<br/>
 This is the function to be differintegrated.<br/>
