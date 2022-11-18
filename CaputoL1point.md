@@ -8,7 +8,7 @@ Calculate the Caputo derivative of a function at a point using the L1 method.
 <ul>
 
 `alpha` : float <br/>
-The order of the differintegral to be computed.<br/>
+The order of the differintegral to be computed. Must be between 0 and 1.<br/>
 
 `f_name` : function handle, lambda function, list, or 1d-array of function values<br/>
 This is the function to be differintegrated.<br/>
