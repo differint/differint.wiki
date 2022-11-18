@@ -1,4 +1,5 @@
 **`differint.RLpoint(alpha, f_name, domain_start=0., domain_end=1., num_points=100)`**
+
 Calculate the RL differintegral at a point with the trapezoid rule.
 
 <ul>
