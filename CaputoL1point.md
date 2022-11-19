@@ -1,5 +1,7 @@
 **`differint.CaputoL1point(alpha, f_name, domain_start=0., domain_end=1., num_points=100)`**
 
+**Currently only available on experimental fork**
+
 Calculate the Caputo derivative of a function at a point using the L1 method.
 
     Karniadakis, G.E.. (2019). Handbook of Fractional Calculus with Applications
