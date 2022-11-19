@@ -1,5 +1,7 @@
 **`differint.CaputoL2Cpoint(alpha, f_name, domain_start=0., domain_end=1., num_points=100)`**
 
+**Currently only available on experimental fork**
+
 Calculate the Caputo derivative of a function at a point using the L2C method. A note: this method requires evaluation of the points f(domain_end + step size) and f(-step_size), and currently will only work if `f_name` is a callable function.
 
     Karniadakis, G.E.. (2019). Handbook of Fractional Calculus with Applications
