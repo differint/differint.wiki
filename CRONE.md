@@ -10,7 +10,7 @@ Calculates the GL derivative approximation using the CRONE operator.
 `alpha` : float <br/>
 The order of the differintegral to be computed. Any value supported by the [GL](GL) method is supported here.<br/>
 
-`f_name` : function handle, lambda function, list, or 1d-array of function values<br/>
+`f_name` : list or 1d-array of function values<br/>
 This is the function to be differintegrated.<br/>
 
 </ul>
