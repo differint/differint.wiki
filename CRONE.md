@@ -1,6 +1,6 @@
 **`differint.CRONE(alpha, f_name)`**
 
-Calculates the GL derivative approximation using the CRONE operator.
+Calculates the GL derivative approximation using the CRONE operator, for the purpose of edge detection as described in the paper:
             
     Mathieu, B., Melchior, P., Oustaloup, A., and Ceyral, Ch. (2003). Fractional differentiation for edge 
     detection. Signal Processing, 83, pp. 2421 -- 2432.
